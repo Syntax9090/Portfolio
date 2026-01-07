@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pallavi Nanda | AI × Marketing × Systems</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background-color: #FAFAF9; color: #1C1917; line-height: 1.6; }
+h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1.5rem; }
+h2 { font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 600; margin-bottom: 2rem; margin-top: 4rem; }
+p { font-size: 1.05rem; color: #57534E; margin-bottom: 1.2rem; }
+a { color: #0C4A6E; text-decoration: none; transition: color 0.2s; }
+a:hover { color: #7C3AED; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+nav { position: sticky; top: 0; background: rgba(250,250,249,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(0,0,0,0.05); z-index: 100; padding: 1.2rem 0; }
+nav .container { display: flex; justify-content: space-between; align-items: center; }
+.nav-brand { font-weight: 700; font-size: 1.1rem; }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a { font-size: 0.95rem; color: #57534E; }
+.hero { padding: 5rem 0 6rem; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+.overline { display: inline-block; font-size: 0.85rem; letter-spacing: 0.1em; color: #0C4A6E; text-transform: uppercase; margin-bottom: 1rem; font-weight: 600; }
+.hero-subtitle { font-size: 1.25rem; color: #57534E; margin-bottom: 1.5rem; font-weight: 500; }
+.hero-cta { display: flex; gap: 1.5rem; margin-top: 2rem; }
+.btn { padding: 0.9rem 1.8rem; border-radius: 6px; font-weight: 600; border: none; cursor: pointer; transition: all 0.2s; }
+.btn-primary { background-color: #0C4A6E; color: white; }
+.btn-primary:hover { background-color: #7C3AED; }
+.btn-secondary { border: 1.5px solid #0C4A6E; color: #0C4A6E; background: transparent; }
+.btn-secondary:hover { background-color: rgba(12,74,110,0.05); }
+.hero-image { background: linear-gradient(135deg, #F5F5F4 0%, #E8E8E6 100%); border-radius: 12px; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; color: #57534E; border: 2px dashed rgba(0,0,0,0.1); }
+section { padding: 4rem 0; border-bottom: 1px solid rgba(0,0,0,0.05); }
+.about-grid { display: grid; grid-template-columns: 2fr 1.2fr; gap: 4rem; }
+.manifesto { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; background: #F5F5F4; padding: 2rem; border-radius: 8px; margin-top: 3rem; }
+.manifesto-item h4 { font-size: 0.85rem; color: #0C4A6E; text-transform: uppercase; margin-bottom: 1rem; }
+.manifesto-item li { color: #57534E; margin-bottom: 0.8rem; list-style: none; padding-left: 1.5rem; position: relative; }
+.manifesto-item li:before { content: "•"; position: absolute; left: 0; color: #0C4A6E; }
+.services-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 2rem; }
+.service-card { background: #F5F5F4; padding: 2.5rem; border-radius: 8px; transition: transform 0.3s; }
+.service-card:hover { transform: translateY(-4px); }
+.stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 3rem; margin-bottom: 3rem; }
+.stat-number { font-size: 3rem; font-weight: 700; color: #0C4A6E; }
+.stat-label { font-size: 0.95rem; color: #57534E; }
+.hubs-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; }
+.hub-card { background: #F5F5F4; padding: 2rem; border-radius: 8px; }
+.hub-card:hover { background: #E8E8E6; }
+.contact-section { background: #F5F5F4; padding: 3rem; border-radius: 8px; text-align: center; }
+.contact-form { max-width: 600px; margin: 0 auto; }
+.form-group { margin-bottom: 1.5rem; text-align: left; }
+.form-group input, .form-group textarea { width: 100%; padding: 0.9rem; border: 1.5px solid #E8E8E6; border-radius: 6px; font-family: inherit; }
+.form-submit { width: 100%; padding: 1rem; background-color: #0C4A6E; color: white; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; }
+footer { background: #1C1917; color: #F5F5F4; padding: 2rem 0; text-align: center; }
+@media (max-width:768px) { .hero { grid-template-columns: 1fr; } .about-grid { grid-template-columns: 1fr; } .services-grid { grid-template-columns: 1fr; } .stats { grid-template-columns: 1fr; } .hubs-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<nav><div class="container"><div class="nav-brand">Pallavi Nanda</div><ul class="nav-links"><li><a href="#about">Evolution</a></li><li><a href="#services">Systems</a></li><li><a href="#proof">Proof</a></li><li><a href="#hubs">Thinking</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<section class="hero"><div class="container" style="display:contents"><div class="hero-text"><div class="overline">AI × Marketing × Systems</div><h1>AI systems, human narratives, measurable growth</h1><p class="hero-subtitle">Designing AI-powered marketing systems that turn complex products into calm, trusted, visible brands.</p><p>Five years building AI infrastructure. Now using the same systems mindset to architect marketing that search engines, AI models, and humans all understand.</p><div class="hero-cta"><button class="btn btn-primary" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">View how I work</button><button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Say hello</button></div></div><div class="hero-image">Replace with your photo</div></div></section>
+<section id="about"><div class="container"><h2>From AI research to AI-powered marketing</h2><div class="about-grid"><div class="about-main"><p>Most people still treat AI and marketing as different worlds. For me, they're the same system seen from two perspectives.</p><p>For 5+ years, I worked as an AI research engineer and deep tech professional—designing, shipping, and debugging systems that had to work. That work taught me how models break, how data behaves, and how complex products actually get used.</p><p>Over time, a pattern emerged: the best technology stalled when the story around it was unclear, or when discovery systems like search and AI assistants could not "see" it. That gap between strong products and weak narratives is where I now work.</p><p>This isn't a career switch. It is an evolution—from engineering AI infrastructure to engineering AI-based marketing systems that drive visibility, trust, and conversion.</p></div><div class="manifesto"><div class="manifesto-item"><h4>How I think</h4><ul><li>Systems over campaigns</li><li>Research over assumptions</li><li>Compounding assets over one-off content</li></ul></div><div class="manifesto-item"><h4>Where I operate</h4><ul><li>AI & developer-first products</li><li>Travel & experiences</li><li>Wine & food</li><li>Culture & lifestyle</li></ul></div></div></div></div></section>
+<section id="services"><div class="container"><h2>What I build</h2><p>Calm, durable marketing systems that align AI, search, and human decision-making.</p><div class="services-grid"><div class="service-card"><h3>AI-based marketing systems</h3><p>End-to-end systems connecting data, content, and distribution. Everything measurable and extensible.</p></div><div class="service-card"><h3>SEO, AEO, GEO strategy</h3><p>Strategic architecture for search engines, AI answer engines, and generative platforms.</p></div><div class="service-card"><h3>High-performing copy</h3><p>Website and product copy that feels simple and deeply structured. Clear positioning, benefit-forward messaging.</p></div><div class="service-card"><h3>Complex to human narratives</h3><p>Translating technical ideas into human-first stories. Long-form, landing pages, content engines.</p></div></div></div></section>
+<section id="proof"><div class="container"><h2>Proof of work</h2><div class="stats"><div class="stat-box"><div class="stat-number">12K+</div><div class="stat-label">Content pieces delivered across brands & products</div></div><div class="stat-box"><div class="stat-number">5+</div><div class="stat-label">Years in AI research & engineering</div></div><div class="stat-box"><div class="stat-number">Multi</div><div class="stat-label">Domain expertise (Tech, Travel, Food, Culture)</div></div></div><p>The real leverage comes from systems: repeatable frameworks for research, positioning, and distribution.</p></div></section>
+<section id="hubs"><div class="container"><h2>Thinking spaces</h2><p>Where work in progress, experiments, and longer-form thinking live.</p><div class="hubs-grid"><div class="hub-card"><h3>Medium</h3><p>Long-form essays on AI systems, marketing architectures, and how products earn trust.</p><a href="https://medium.com/@syntax9090" target="_blank">Visit →</a></div><div class="hub-card"><h3>GitHub</h3><p>Technical explorations—prototypes, notebooks, and documentation for AI-driven tools.</p><a href="https://github.com/Syntax9090" target="_blank">Visit →</a></div><div class="hub-card"><h3>LinkedIn</h3><p>Day-to-day thinking on AI-powered marketing, positioning, and building in public.</p><a href="https://www.linkedin.com/in/pallavindev/" target="_blank">Visit →</a></div></div></div></section>
+<section id="contact"><div class="container"><div class="contact-section"><h2>Let's explore fit</h2><p>If you're building something ambitious and need someone who understands both the boardroom and the build-room, I'm happy to think with you.</p><div class="contact-form"><form onsubmit="alert('Thank you! I'll get back to you soon.'); return false;"><div class="form-group"><label>Name</label><input type="text" required></div><div class="form-group"><label>Email</label><input type="email" required></div><div class="form-group"><label>What are you working on?</label><textarea required></textarea></div><button type="submit" class="form-submit">Send note</button></form></div><div style="margin-top:2rem; padding-top:2rem; border-top:1px solid #E8E8E6; font-size:0.95rem;">Or reach out: <a href="mailto:pallavin618@gmail.com">pallavin618@gmail.com</a></div></div></div></section>
+<footer><p>&copy; 2026 Pallavi Nanda. All rights reserved.</p></footer>
+</body>
+</html>
